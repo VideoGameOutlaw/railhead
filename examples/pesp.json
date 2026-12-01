@@ -1,0 +1,229 @@
+{
+ "period": 30,
+ "activities": [
+  {
+   "from": "Valeo dep Ald",
+   "to": "Valeo arr Bri",
+   "lo": 6,
+   "hi": 8,
+   "w": 3
+  },
+  {
+   "from": "Valeo arr Bri",
+   "to": "Valeo dep Bri",
+   "lo": 1,
+   "hi": 5,
+   "w": 4
+  },
+  {
+   "from": "Valeo dep Bri",
+   "to": "Valeo arr Cop",
+   "lo": 9,
+   "hi": 11,
+   "w": 3
+  },
+  {
+   "from": "Valeo arr Cop",
+   "to": "Valeo dep Cop",
+   "lo": 1,
+   "hi": 5,
+   "w": 4
+  },
+  {
+   "from": "Valeo dep Cop",
+   "to": "Valeo arr Dun",
+   "lo": 7,
+   "hi": 9,
+   "w": 3
+  },
+  {
+   "from": "Valei dep Dun",
+   "to": "Valei arr Cop",
+   "lo": 7,
+   "hi": 9,
+   "w": 3
+  },
+  {
+   "from": "Valei arr Cop",
+   "to": "Valei dep Cop",
+   "lo": 1,
+   "hi": 5,
+   "w": 4
+  },
+  {
+   "from": "Valei dep Cop",
+   "to": "Valei arr Bri",
+   "lo": 9,
+   "hi": 11,
+   "w": 3
+  },
+  {
+   "from": "Valei arr Bri",
+   "to": "Valei dep Bri",
+   "lo": 1,
+   "hi": 5,
+   "w": 4
+  },
+  {
+   "from": "Valei dep Bri",
+   "to": "Valei arr Ald",
+   "lo": 6,
+   "hi": 8,
+   "w": 3
+  },
+  {
+   "from": "Valeo arr Dun",
+   "to": "Valei dep Dun",
+   "lo": 5,
+   "hi": 14,
+   "w": 1
+  },
+  {
+   "from": "Valei arr Ald",
+   "to": "Valeo dep Ald",
+   "lo": 5,
+   "hi": 14,
+   "w": 1
+  },
+  {
+   "from": "Mooro dep Ham",
+   "to": "Mooro arr Bri",
+   "lo": 11,
+   "hi": 13,
+   "w": 3
+  },
+  {
+   "from": "Mooro arr Bri",
+   "to": "Mooro dep Bri",
+   "lo": 1,
+   "hi": 5,
+   "w": 4
+  },
+  {
+   "from": "Mooro dep Bri",
+   "to": "Mooro arr Ess",
+   "lo": 8,
+   "hi": 10,
+   "w": 3
+  },
+  {
+   "from": "Moori dep Ess",
+   "to": "Moori arr Bri",
+   "lo": 8,
+   "hi": 10,
+   "w": 3
+  },
+  {
+   "from": "Moori arr Bri",
+   "to": "Moori dep Bri",
+   "lo": 1,
+   "hi": 5,
+   "w": 4
+  },
+  {
+   "from": "Moori dep Bri",
+   "to": "Moori arr Ham",
+   "lo": 11,
+   "hi": 13,
+   "w": 3
+  },
+  {
+   "from": "Mooro arr Ess",
+   "to": "Moori dep Ess",
+   "lo": 5,
+   "hi": 14,
+   "w": 1
+  },
+  {
+   "from": "Moori arr Ham",
+   "to": "Mooro dep Ham",
+   "lo": 5,
+   "hi": 14,
+   "w": 1
+  },
+  {
+   "from": "Valeo arr Bri",
+   "to": "Mooro dep Bri",
+   "lo": 3,
+   "hi": 32,
+   "w": 5
+  },
+  {
+   "from": "Mooro arr Bri",
+   "to": "Valeo dep Bri",
+   "lo": 3,
+   "hi": 32,
+   "w": 5
+  },
+  {
+   "from": "Valeo dep Bri",
+   "to": "Mooro dep Bri",
+   "lo": 3,
+   "hi": 27,
+   "w": 0
+  },
+  {
+   "from": "Valeo arr Bri",
+   "to": "Moori dep Bri",
+   "lo": 3,
+   "hi": 32,
+   "w": 5
+  },
+  {
+   "from": "Moori arr Bri",
+   "to": "Valeo dep Bri",
+   "lo": 3,
+   "hi": 32,
+   "w": 5
+  },
+  {
+   "from": "Valeo dep Bri",
+   "to": "Moori dep Bri",
+   "lo": 3,
+   "hi": 27,
+   "w": 0
+  },
+  {
+   "from": "Valei arr Bri",
+   "to": "Mooro dep Bri",
+   "lo": 3,
+   "hi": 32,
+   "w": 5
+  },
+  {
+   "from": "Mooro arr Bri",
+   "to": "Valei dep Bri",
+   "lo": 3,
+   "hi": 32,
+   "w": 5
+  },
+  {
+   "from": "Valei dep Bri",
+   "to": "Mooro dep Bri",
+   "lo": 3,
+   "hi": 27,
+   "w": 0
+  },
+  {
+   "from": "Valei arr Bri",
+   "to": "Moori dep Bri",
+   "lo": 3,
+   "hi": 32,
+   "w": 5
+  },
+  {
+   "from": "Moori arr Bri",
+   "to": "Valei dep Bri",
+   "lo": 3,
+   "hi": 32,
+   "w": 5
+  },
+  {
+   "from": "Valei dep Bri",
+   "to": "Moori dep Bri",
+   "lo": 3,
+   "hi": 27,
+   "w": 0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# Two lines joining, with a trap point that gives flank protection.
+network Foldgate Junction
+track M1 length 700 speed 110
+points J1 length 50 speed 60
+track M2 length 800 speed 110
+track B1 length 500 speed 60
+points T1 length 30 speed 30
+track N1 length 60 speed 30
+chain M1 J1:n>s M2
+chain B1 T1:s>n J1:r>
+chain T1:>r N1
+boundary M1.a Main
+boundary B1.a Branch
+boundary M2.b East
+buffer N1.b Trap
+signal A1 on M1 up aspects 4
+signal A2 on B1 up
+signal A3 on M2 down aspects 4

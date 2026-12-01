@@ -1,0 +1,265 @@
+{
+ "rules": {
+  "maxSpread": 540,
+  "maxDriving": 330,
+  "maxStretch": 240,
+  "breakLen": 30,
+  "change": 6,
+  "fixed": 300,
+  "perMinute": 1
+ },
+ "tasks": [
+  {
+   "id": "L1o1",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 360,
+   "end": 408
+  },
+  {
+   "id": "L1i1",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 417,
+   "end": 465
+  },
+  {
+   "id": "L1o2",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 415,
+   "end": 463
+  },
+  {
+   "id": "L1i2",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 472,
+   "end": 520
+  },
+  {
+   "id": "L1o3",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 470,
+   "end": 518
+  },
+  {
+   "id": "L1i3",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 527,
+   "end": 575
+  },
+  {
+   "id": "L1o4",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 525,
+   "end": 573
+  },
+  {
+   "id": "L1i4",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 582,
+   "end": 630
+  },
+  {
+   "id": "L1o5",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 580,
+   "end": 628
+  },
+  {
+   "id": "L1i5",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 637,
+   "end": 685
+  },
+  {
+   "id": "L1o6",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 635,
+   "end": 683
+  },
+  {
+   "id": "L1i6",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 692,
+   "end": 740
+  },
+  {
+   "id": "L1o7",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 690,
+   "end": 738
+  },
+  {
+   "id": "L1i7",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 747,
+   "end": 795
+  },
+  {
+   "id": "L1o8",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 745,
+   "end": 793
+  },
+  {
+   "id": "L1i8",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 802,
+   "end": 850
+  },
+  {
+   "id": "L1o9",
+   "from": "Aldby",
+   "to": "Copley",
+   "start": 800,
+   "end": 848
+  },
+  {
+   "id": "L1i9",
+   "from": "Copley",
+   "to": "Aldby",
+   "start": 857,
+   "end": 905
+  },
+  {
+   "id": "L2o1",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 373,
+   "end": 408
+  },
+  {
+   "id": "L2i1",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 417,
+   "end": 452
+  },
+  {
+   "id": "L2o2",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 428,
+   "end": 463
+  },
+  {
+   "id": "L2i2",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 472,
+   "end": 507
+  },
+  {
+   "id": "L2o3",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 483,
+   "end": 518
+  },
+  {
+   "id": "L2i3",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 527,
+   "end": 562
+  },
+  {
+   "id": "L2o4",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 538,
+   "end": 573
+  },
+  {
+   "id": "L2i4",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 582,
+   "end": 617
+  },
+  {
+   "id": "L2o5",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 593,
+   "end": 628
+  },
+  {
+   "id": "L2i5",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 637,
+   "end": 672
+  },
+  {
+   "id": "L2o6",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 648,
+   "end": 683
+  },
+  {
+   "id": "L2i6",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 692,
+   "end": 727
+  },
+  {
+   "id": "L2o7",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 703,
+   "end": 738
+  },
+  {
+   "id": "L2i7",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 747,
+   "end": 782
+  },
+  {
+   "id": "L2o8",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 758,
+   "end": 793
+  },
+  {
+   "id": "L2i8",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 802,
+   "end": 837
+  },
+  {
+   "id": "L2o9",
+   "from": "Copley",
+   "to": "Dunmere",
+   "start": 813,
+   "end": 848
+  },
+  {
+   "id": "L2i9",
+   "from": "Dunmere",
+   "to": "Copley",
+   "start": 857,
+   "end": 892
+  }
+ ]
+}

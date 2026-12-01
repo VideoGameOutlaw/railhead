@@ -1,0 +1,6 @@
+{ "trains": [
+  { "id": "1A01", "type": "local", "from": "West", "to": "East", "enter": "08:00", "stops": [{ "station": "Sedgewick", "dep": "08:03", "dwell": 40 }], "due": "08:05" },
+  { "id": "1B02", "type": "local", "from": "East", "to": "West", "enter": "08:00", "stops": [{ "station": "Sedgewick", "dep": "08:03", "dwell": 40 }], "due": "08:05" },
+  { "id": "6F03", "type": "freight", "from": "West", "to": "East", "enter": "08:04", "stops": [], "due": "08:08" },
+  { "id": "1B04", "type": "local", "from": "East", "to": "West", "enter": "08:06", "stops": [{ "station": "Sedgewick", "dep": "08:08", "dwell": 40 }], "due": "08:12" }
+] }

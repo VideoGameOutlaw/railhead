@@ -1,0 +1,584 @@
+{
+ "services": [
+  {
+   "id": "L1o1",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 360,
+     "dep": 360
+    },
+    {
+     "stop": "Copley",
+     "arr": 408,
+     "dep": 408
+    }
+   ]
+  },
+  {
+   "id": "L1i1",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 417,
+     "dep": 417
+    },
+    {
+     "stop": "Aldby",
+     "arr": 465,
+     "dep": 465
+    }
+   ]
+  },
+  {
+   "id": "L1o2",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 415,
+     "dep": 415
+    },
+    {
+     "stop": "Copley",
+     "arr": 463,
+     "dep": 463
+    }
+   ]
+  },
+  {
+   "id": "L1i2",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 472,
+     "dep": 472
+    },
+    {
+     "stop": "Aldby",
+     "arr": 520,
+     "dep": 520
+    }
+   ]
+  },
+  {
+   "id": "L1o3",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 470,
+     "dep": 470
+    },
+    {
+     "stop": "Copley",
+     "arr": 518,
+     "dep": 518
+    }
+   ]
+  },
+  {
+   "id": "L1i3",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 527,
+     "dep": 527
+    },
+    {
+     "stop": "Aldby",
+     "arr": 575,
+     "dep": 575
+    }
+   ]
+  },
+  {
+   "id": "L1o4",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 525,
+     "dep": 525
+    },
+    {
+     "stop": "Copley",
+     "arr": 573,
+     "dep": 573
+    }
+   ]
+  },
+  {
+   "id": "L1i4",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 582,
+     "dep": 582
+    },
+    {
+     "stop": "Aldby",
+     "arr": 630,
+     "dep": 630
+    }
+   ]
+  },
+  {
+   "id": "L1o5",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 580,
+     "dep": 580
+    },
+    {
+     "stop": "Copley",
+     "arr": 628,
+     "dep": 628
+    }
+   ]
+  },
+  {
+   "id": "L1i5",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 637,
+     "dep": 637
+    },
+    {
+     "stop": "Aldby",
+     "arr": 685,
+     "dep": 685
+    }
+   ]
+  },
+  {
+   "id": "L1o6",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 635,
+     "dep": 635
+    },
+    {
+     "stop": "Copley",
+     "arr": 683,
+     "dep": 683
+    }
+   ]
+  },
+  {
+   "id": "L1i6",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 692,
+     "dep": 692
+    },
+    {
+     "stop": "Aldby",
+     "arr": 740,
+     "dep": 740
+    }
+   ]
+  },
+  {
+   "id": "L1o7",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 690,
+     "dep": 690
+    },
+    {
+     "stop": "Copley",
+     "arr": 738,
+     "dep": 738
+    }
+   ]
+  },
+  {
+   "id": "L1i7",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 747,
+     "dep": 747
+    },
+    {
+     "stop": "Aldby",
+     "arr": 795,
+     "dep": 795
+    }
+   ]
+  },
+  {
+   "id": "L1o8",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 745,
+     "dep": 745
+    },
+    {
+     "stop": "Copley",
+     "arr": 793,
+     "dep": 793
+    }
+   ]
+  },
+  {
+   "id": "L1i8",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 802,
+     "dep": 802
+    },
+    {
+     "stop": "Aldby",
+     "arr": 850,
+     "dep": 850
+    }
+   ]
+  },
+  {
+   "id": "L1o9",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Aldby",
+     "arr": 800,
+     "dep": 800
+    },
+    {
+     "stop": "Copley",
+     "arr": 848,
+     "dep": 848
+    }
+   ]
+  },
+  {
+   "id": "L1i9",
+   "line": "L1",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 857,
+     "dep": 857
+    },
+    {
+     "stop": "Aldby",
+     "arr": 905,
+     "dep": 905
+    }
+   ]
+  },
+  {
+   "id": "L2o1",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 373,
+     "dep": 373
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 408,
+     "dep": 408
+    }
+   ]
+  },
+  {
+   "id": "L2i1",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 417,
+     "dep": 417
+    },
+    {
+     "stop": "Copley",
+     "arr": 452,
+     "dep": 452
+    }
+   ]
+  },
+  {
+   "id": "L2o2",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 428,
+     "dep": 428
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 463,
+     "dep": 463
+    }
+   ]
+  },
+  {
+   "id": "L2i2",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 472,
+     "dep": 472
+    },
+    {
+     "stop": "Copley",
+     "arr": 507,
+     "dep": 507
+    }
+   ]
+  },
+  {
+   "id": "L2o3",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 483,
+     "dep": 483
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 518,
+     "dep": 518
+    }
+   ]
+  },
+  {
+   "id": "L2i3",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 527,
+     "dep": 527
+    },
+    {
+     "stop": "Copley",
+     "arr": 562,
+     "dep": 562
+    }
+   ]
+  },
+  {
+   "id": "L2o4",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 538,
+     "dep": 538
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 573,
+     "dep": 573
+    }
+   ]
+  },
+  {
+   "id": "L2i4",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 582,
+     "dep": 582
+    },
+    {
+     "stop": "Copley",
+     "arr": 617,
+     "dep": 617
+    }
+   ]
+  },
+  {
+   "id": "L2o5",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 593,
+     "dep": 593
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 628,
+     "dep": 628
+    }
+   ]
+  },
+  {
+   "id": "L2i5",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 637,
+     "dep": 637
+    },
+    {
+     "stop": "Copley",
+     "arr": 672,
+     "dep": 672
+    }
+   ]
+  },
+  {
+   "id": "L2o6",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 648,
+     "dep": 648
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 683,
+     "dep": 683
+    }
+   ]
+  },
+  {
+   "id": "L2i6",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 692,
+     "dep": 692
+    },
+    {
+     "stop": "Copley",
+     "arr": 727,
+     "dep": 727
+    }
+   ]
+  },
+  {
+   "id": "L2o7",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 703,
+     "dep": 703
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 738,
+     "dep": 738
+    }
+   ]
+  },
+  {
+   "id": "L2i7",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 747,
+     "dep": 747
+    },
+    {
+     "stop": "Copley",
+     "arr": 782,
+     "dep": 782
+    }
+   ]
+  },
+  {
+   "id": "L2o8",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 758,
+     "dep": 758
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 793,
+     "dep": 793
+    }
+   ]
+  },
+  {
+   "id": "L2i8",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 802,
+     "dep": 802
+    },
+    {
+     "stop": "Copley",
+     "arr": 837,
+     "dep": 837
+    }
+   ]
+  },
+  {
+   "id": "L2o9",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Copley",
+     "arr": 813,
+     "dep": 813
+    },
+    {
+     "stop": "Dunmere",
+     "arr": 848,
+     "dep": 848
+    }
+   ]
+  },
+  {
+   "id": "L2i9",
+   "line": "L2",
+   "calls": [
+    {
+     "stop": "Dunmere",
+     "arr": 857,
+     "dep": 857
+    },
+    {
+     "stop": "Copley",
+     "arr": 892,
+     "dep": 892
+    }
+   ]
+  }
+ ],
+ "change": {
+  "Copley": 5
+ },
+ "walks": []
+}

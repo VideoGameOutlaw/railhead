@@ -1,0 +1,29 @@
+{
+  "name": "railhead",
+  "version": "0.1.0",
+  "description": "A railway operations engine and signal-box workbench in strict TypeScript",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "railhead": "build/src/cli/main.js"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "compile": "node scripts/clean.mjs build && tsc -p tsconfig.json",
+    "test": "npm run compile && node --test \"build/test/*.test.js\"",
+    "build": "npm run compile && node scripts/build-site.mjs",
+    "oracle": "npm run compile && node build/src/cli/oracle-dump.js > build/oracle.json && python3 oracle/oracle.py build/oracle.json",
+    "planted": "npm run compile && node build/src/cli/planted.js",
+    "bench": "npm run compile && node build/src/cli/bench.js",
+    "serve": "node scripts/serve.mjs site 8080",
+    "images": "npm run compile && node build/src/cli/images.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,20 @@
+# A passing loop on a single line.
+network Sedgewick Loop
+track W1 length 900 speed 100 gradient 2
+points P1 length 40 speed 50
+track D1 length 340 speed 80
+track D2 length 340 speed 50
+points P2 length 40 speed 50
+track E1 length 900 speed 100 gradient -3
+chain W1 P1:s>n D1 P2:n>s E1
+chain P1:>r D2 P2:r>
+boundary W1.a West
+boundary E1.b East
+signal S1 on W1 up
+signal S2 on D1 up overlap 40
+signal S3 on D2 up overlap 40
+signal S4 on E1 down
+signal S5 on D1 down overlap 40
+signal S6 on D2 down overlap 40
+platform One on D1 station Sedgewick
+platform Two on D2 station Sedgewick
